@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+.streamlit/secrets.toml
+*.zip
+*.tar*
+/du_lieu/
+/ket_qua/*
+!/ket_qua/pklot_test_20261204_001631_248119/
+/ket_qua/*/anh_doi_chieu/
+*.jpg
+*.png
+*.docx
+.ipynb_checkpoints/
