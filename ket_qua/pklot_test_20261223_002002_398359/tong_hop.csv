@@ -1,0 +1,2 @@
+﻿method,model,mean_ms,n_slots,n_frames,n_frames_complete,accuracy,precision,recall,f1,macro_f1,recall_trong,coverage,false_free_rate,tp,tn,fp,fn,unknown_busy,unknown_free,mae_free,exact_count,exact_slots
+hog_svm,HOG SVM gaussian C=0.01,25.06519600196043,5578,200,184,0.9915740408748656,0.9896765313145217,0.9782312925170068,0.9839206294902497,0.9891059481715794,0.99634858812074,1.0,0.021768707482993196,1438,4093,15,32,0,0,0.19021739130434784,0.8586956521739131,0.8586956521739131
