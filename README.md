@@ -42,13 +42,22 @@ Hệ thống sử dụng các kỹ thuật xử lý ảnh kết hợp với mô 
 | `.gitignore` | Cấu hình loại trừ các tệp không cần thiết |
 | `README.md` | Giới thiệu và hướng dẫn sử dụng |
 
+
 ## 5. Dữ liệu sử dụng
 
 Dự án sử dụng bộ dữ liệu gồm 1.000 ảnh được lựa chọn từ bộ dữ liệu PKLot.
 
 - Nguồn: PKLot – Almeida và cộng sự.
-- Trang dữ liệu gốc: [PKLot Dataset](https://web.inf.ufpr.br/vri/databases/parking-lot-database/)
-- Bộ dữ liệu của dự án: Sẽ bổ sung đường dẫn tải xuống.
+- Dữ liệu gốc: [PKLot Dataset](https://web.inf.ufpr.br/vri/databases/parking-lot-database/)
+- Tải dữ liệu dự án: [SMART PARKING DATASET 1000](https://drive.google.com/file/d/1wqs6tuyXrlD3MTSzvFqtZ1pDutR5Zfrh/view?usp=drive_link)
+
+### Hướng dẫn chuẩn bị dữ liệu
+
+1. Tải tệp ZIP từ đường dẫn trên.
+2. Giải nén vào thư mục gốc của dự án.
+3. Đảm bảo thư mục `du_lieu/` nằm cùng cấp với `ma_nguon/`, `mo_hinh/` và `BAT_DAU.bat`.
+4. Giữ nguyên cấu trúc dữ liệu sau khi giải nén.
+
 
 ## 6. Hướng dẫn sử dụng
 
