@@ -11,5 +11,8 @@ __pycache__/
 /ket_qua/*/anh_doi_chieu/
 *.jpg
 *.png
+!/ket_qua/anh_demo/
+!/ket_qua/anh_demo/*.jpg
+!/ket_qua/anh_demo/*.png
 *.docx
 .ipynb_checkpoints/
