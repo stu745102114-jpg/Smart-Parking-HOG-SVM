@@ -83,7 +83,7 @@ Kết quả kiểm thử được lưu trong thư mục `ket_qua/`, bao gồm:
 |---|---|
 | Tuấn | Giao diện Streamlit, kiểm thử, đánh giá và tích hợp hệ thống |
 | Mạnh | Xử lý ảnh và chuẩn bị dữ liệu ROI |
-| Hùng | Huấn luyện mô hình HOG + SVM và xây dựng notebook |
+| Hưng | Huấn luyện mô hình HOG + SVM và xây dựng notebook |
 
 ## 9. Tài liệu tham khảo
 
